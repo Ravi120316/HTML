@@ -1,0 +1,100 @@
+# HTML, CSS, and JavaScript Complete Beginner Notes
+
+## 1️⃣ What is HTML?
+- **Full Form:** HyperText Markup Language
+- **Definition:** HTML is a markup language used to create and structure content on the web.
+- **Role:** It tells the browser what content to show and how it is organized.
+
+**Example:**
+```html
+<h1>My First Webpage</h1>
+<p>This is a paragraph.</p>
+```
+
+## 2️⃣ Uses of HTML
+1) Structuring content: Headings, paragraphs, lists, links, images, tables, forms.  
+2) Creating web pages: All websites are built with HTML at their core.  
+3) Embedding media: Videos, audio, images, and other multimedia.  
+4) Linking pages: Using hyperlinks (<a> tags) to connect pages.  
+
+## 3️⃣ Common HTML Tags
+| Tag           | Purpose                  |
+|---------------|--------------------------|
+| <h1> to <h6>  | Headings                 |
+| <p>           | Paragraph                |
+| <a>           | Link                     |
+| <img>         | Image                    |
+| <ul> / <ol>   | List (unordered/ordered) |
+| <li>          | List item                |
+| <div>         | Division / container     |
+| <span>        | Inline container         |
+
+## 4️⃣ HTML Lists
+### Unordered List
+<ul>
+    <li>Item 1</li>
+    <li>Item 2</li>
+</ul>
+
+### Ordered List
+<ol>
+    <li>First</li>
+    <li>Second</li>
+</ol>
+
+## 5️⃣ Links & Images
+**Link:**  
+<a href="https://www.google.com">Go to Google</a>  
+
+**Image:**  
+<img src="image.jpg" alt="My Image" width="200">  
+
+## 6️⃣ What is CSS and Why We Need It?
+**CSS = Cascading Style Sheets**  
+
+**Purpose:** HTML defines structure, CSS defines style.  
+
+**Uses:**  
+1) Change colors, fonts, backgrounds.  
+2) Layout pages (grid, flexbox, positioning).  
+3) Make pages responsive on different devices.  
+
+**Example:**  
+<p style="color: red; font-size: 20px;">This is a styled paragraph.</p>  
+
+## 7️⃣ What is JavaScript and Why We Need It?
+**JavaScript:** Programming language for the web.  
+
+**Purpose:** Adds interactivity and dynamic behavior to web pages.  
+
+**Uses:**  
+1) Respond to user actions (click, hover, input)  
+2) Validate forms before submission  
+3) Change content dynamically without page reload  
+4) Create animations, sliders, pop-ups, and interactive games  
+
+**Example:**  
+<button onclick="alert('Hello World!')">Click Me</button>  
+
+## 8️⃣ How to Run HTML Page
+1) Create a .html file in a text editor (VS Code recommended).  
+2) Open the file in a browser (Chrome / Edge / Firefox).  
+3) Save changes and refresh the browser to see updates.  
+
+## 9️⃣ Summary Table
+| Technology  | Role                                   |
+|------------|----------------------------------------|
+| HTML       | Structure of the page (skeleton)      |
+| CSS        | Style and layout (make it look good)  |
+| JavaScript | Interactivity and dynamic behavior    |
+
+**Analogy:**  
+- HTML → Bricks and walls (structure)  
+- CSS → Paint and decorations (style)  
+- JavaScript → Electricity and gadgets (functionality)  
+
+## 10️⃣ Tips for Beginners
+- Always open and close tags (except <img> or <br>).  
+- Use proper indentation for readability.  
+- Start small projects like a portfolio, to-do list, or a simple webpage.  
+- Practice regularly and combine HTML, CSS, and JS together.  
